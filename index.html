@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Noticias - Laboratorio Cloud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧪 Portal de Noticias</h1>
+            <p>Laboratorio de Tecnologías para Negocios Digitales</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <button id="loadNewsBtn" class="btn-primary">📰 Cargar Noticias</button>
+                <div id="loading" class="loading" style="display: none;">
+                    <span>Cargando noticias...</span>
+                </div>
+            </div>
+
+            <div id="errorMessage" class="error-message" style="display: none;"></div>
+
+            <section id="newsContainer" class="news-container">
+                <div class="welcome-message">
+                    <h2>Bienvenido al Portal de Noticias</h2>
+                    <p>Haz clic en "Cargar Noticias" para ver los últimos titulares.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Powered by Azure Functions & NewsAPI</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
